@@ -7,7 +7,6 @@
 .gitignore
 .github/
 .circleci/
-.trellis/
 .agents/
 .codex/
 .claude/

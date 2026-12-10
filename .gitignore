@@ -23,9 +23,3 @@ node_modules/
 .env
 .env.*
 !.env.localtest.example
-
-# Trellis project memory and configuration are intended to be tracked:
-# .trellis/workflow.md, .trellis/config.yaml, .trellis/spec/,
-# .trellis/tasks/, .trellis/workspace/, and .trellis/.developer.
-#
-# Trellis runtime/session artifacts stay ignored in .trellis/.gitignore.
